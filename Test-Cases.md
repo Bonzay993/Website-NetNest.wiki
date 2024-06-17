@@ -63,7 +63,7 @@
   1. Verify that each text card displays the correct heading and paragraph.
   2. Verify that each image card displays the correct image.
 
-### 5. Reviews Section
+# 5. Reviews Section
 
 **Test Case 5.1: Review Boxes Content**
 - **Objective:** Ensure that all review boxes display the correct content.
@@ -71,7 +71,7 @@
   1. Verify that there are three review boxes.
   2. Verify that each box displays the correct heading, review text, and five-star rating.
 
-### 6. Get Started Section
+# 6. Get Started Section
 
 **Test Case 6.1: Contact Sales Button**
 - **Objective:** Ensure that the "Contact Sales" button works correctly.
@@ -79,7 +79,7 @@
   1. Click the "Contact Sales" button in the "Get Started" section.
   2. Verify that it redirects to the `contact.html` page.
 
-### 7. Footer
+# 7. Footer
 
 **Test Case 7.1: Subscription Form**
 - **Objective:** Ensure that the subscription form works correctly.
