@@ -7,6 +7,7 @@
  2. Verify that it redirects to the home section of the website (`index.html`).
 
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/home-button.gif)
+
  3. Click on the "Reviews" link in the main navigation.
  4. Verify that it scrolls to the "Reviews" section on the home page.
  5. Click on the "Pricing" link in the main navigation.
