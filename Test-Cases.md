@@ -10,12 +10,23 @@
 
  3. Click on the "Reviews" link in the main navigation.
  4. Verify that it scrolls to the "Reviews" section on the home page.
+
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/reviews-button.gif)
+ 
  5. Click on the "Pricing" link in the main navigation.
  6. Verify that it scrolls to the "Pricing" section on the home page.
+
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/pricing-button.gif)
+
  7. Click on the "Help" link in the main navigation.
  8. Verify that it redirects to the `help.html` page.
- 9. Click on the "Contact Sales" link in the main navigation.
+
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/help-button.gif)
+ 
+9. Click on the "Contact Sales" link in the main navigation.
  10. Verify that it redirects to the `contact.html` page.
+
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/contactsales-button.gif)
 
 **Test Case 1.2: Hamburger Menu Functionality**
 - **Objective:** Ensure the hamburger menu expands/collapses and the links work correctly on smaller screens.
