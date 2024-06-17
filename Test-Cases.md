@@ -1,4 +1,4 @@
-### 1. Header Navigation
+# 1. Header Navigation
 
 **Test Case 1.1: Main Navigation Links**
 - **Objective:** Ensure that all navigation links in the header navigate to the correct sections/pages.
@@ -22,7 +22,7 @@
   3. Verify that the menu items expand and are visible.
   4. Click on each menu item and verify that it navigates to the correct section/page (same as Test Case 1.1).
 
-### 2. Hero Section
+# 2. Hero Section
 
 **Test Case 2.1: Hero Heading and Paragraph**
 - **Objective:** Ensure the hero heading and paragraph are displayed correctly.
@@ -41,7 +41,7 @@
 - **Steps:**
   1. Verify that the hero image is visible and displays the correct image.
 
-### 3. Pricing Section
+# 3. Pricing Section
 
 **Test Case 3.1: Pricing Cards Display**
 - **Objective:** Ensure that all pricing cards are displayed correctly with the right content.
@@ -55,7 +55,7 @@
   1. Click the "Contact Sales" button in the pricing section.
   2. Verify that it redirects to the `contact.html` page.
 
-### 4. Four Cards Section
+# 4. Four Cards Section
 
 **Test Case 4.1: Text and Image Cards**
 - **Objective:** Ensure that text and image cards are displayed correctly.
