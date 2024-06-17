@@ -4,7 +4,7 @@
 - **Objective:** Ensure that all navigation links in the header navigate to the correct sections/pages.
 - **Steps:**
   1.Click on the "Home" link in the main navigation.
-  2. Verify that it redirects to the home section of the website (`index.html`).
+  2.Verify that it redirects to the home section of the website (`index.html`).
   3. Click on the "Reviews" link in the main navigation.
   4. Verify that it scrolls to the "Reviews" section on the home page.
   5. Click on the "Pricing" link in the main navigation.
