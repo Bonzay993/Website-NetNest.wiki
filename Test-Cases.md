@@ -137,3 +137,17 @@
  2. Verify that each link opens the corresponding social media page in a new tab.
 
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/social-media-links.gif)
+# 2. Help Page
+## FAQ Dropdowns
+
+**Test Case**: Verify the functionality of each FAQ dropdown.
+
+**Steps**:
+1. Click on each FAQ question.
+2. Verify that the associated answer panel expands to display the answer.
+3. Click on the same FAQ question again.
+4. Verify that the associated answer panel collapses to hide the answer.
+
+**Expected Result**: Each FAQ should expand and collapse correctly, displaying and hiding the answer.
+
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/help-page.gif)
