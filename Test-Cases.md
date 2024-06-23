@@ -151,3 +151,43 @@
 **Expected Result**: Each FAQ should expand and collapse correctly, displaying and hiding the answer.
 
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/help-page.gif)
+
+# 3. Contact Sales Page
+
+## Form Fields
+- **Test Case:** Check if the form fields are correctly displayed and functional.
+- **Test Method:**
+  - Open the HTML file in a browser.
+  - Verify the presence of form fields:
+    - First name, Last name, Email address, Phone number, Company.
+  - Ensure the required fields are marked with `*` and cannot be left empty.
+
+## Radio Buttons
+- **Test Case:** Check the functionality of radio buttons for package selection.
+- **Test Method:**
+  - Open the HTML file in a browser.
+  - Verify the presence and functionality of radio buttons for "Premium," "Business," and "Cloud Startup."
+  - Ensure only one radio button can be selected at a time.
+
+## Text Area
+- **Test Case:** Check if the text area for additional messages is functional.
+- **Test Method:**
+  - Open the HTML file in a browser.
+  - Verify the presence and functionality of the text area with placeholder text.
+
+## Submit Button and reCAPTCHA
+- **Test Case:** Check if the submit button and reCAPTCHA are functional.
+- **Test Method:**
+  - Open the HTML file in a browser.
+  - Verify the presence and functionality of the reCAPTCHA widget.
+  - Click the submit button and verify that the form submits successfully and the success page is displayed.
+
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/contact-page.gif)
+
+## Test Cases for Get in Touch Section
+
+### Contact Information
+- **Test Case:** Check if the contact information is correctly displayed.
+- **Test Method:**
+  - Open the HTML file in a browser.
+  - Verify the presence and accuracy of the address, email, and telephone information.
