@@ -137,6 +137,7 @@
  2. Verify that each link opens the corresponding social media page in a new tab.
 
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/social-media-links.gif)
+
 # 2. Help Page
 ##   FAQ Dropdowns
 
@@ -190,4 +191,4 @@
   - Open the HTML file in a browser.
   - Verify the presence and accuracy of the address, email, and telephone information.
 
-![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/footer-form-success-page.gif)
+![alt text](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/img/contact-sales-info.png)
