@@ -113,6 +113,8 @@
  2. Check the subscription checkbox.
  3. Click the "Submit" button and verify that it redirects to the correct form action URL.
 
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/footer-form.gif)
+
 **Test Case 7.2: Footer Links**
 - **Objective:** Ensure that all footer links navigate to the correct sections/pages.
 - **Steps:**
