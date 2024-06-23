@@ -184,10 +184,10 @@
 
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/contact-page.gif)
 
-## Test Cases for Get in Touch Section
-
-### Contact Information
+## Contact Information
 - **Test Case:** Check if the contact information is correctly displayed.
 - **Test Method:**
   - Open the HTML file in a browser.
   - Verify the presence and accuracy of the address, email, and telephone information.
+
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/footer-form-success-page.gif)
