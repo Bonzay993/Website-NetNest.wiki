@@ -35,7 +35,7 @@
  2. Click the hamburger menu icon.
  3. Verify that the menu items expand and are visible.
  4. Click on each menu item and verify that it navigates to the correct section/page (same as Test Case 1.1).
-
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/hamburger-menu-functionality.gif)
 # 2. Hero Section
 
 **Test Case 2.1: Hero Heading and Paragraph**
