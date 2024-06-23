@@ -35,7 +35,9 @@
  2. Click the hamburger menu icon.
  3. Verify that the menu items expand and are visible.
  4. Click on each menu item and verify that it navigates to the correct section/page (same as Test Case 1.1).
+
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/hamburger-menu-functionality.gif)
+
 # 2. Hero Section
 
 **Test Case 2.1: Hero Heading and Paragraph**
@@ -78,6 +80,7 @@
 - **Steps:**
  1. Verify that each text card displays the correct heading and paragraph.
  2. Verify that each image card displays the correct image.
+
 ![alt text](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/img/four-cards-section.png)
 
 # 5. Reviews Section
@@ -87,6 +90,7 @@
 - **Steps:**
  1. Verify that there are three review boxes.
  2. Verify that each box displays the correct heading, review text, and five-star rating.
+
 ![alt text](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/img/reviews-section.png)
 
 # 6. Get Started Section
@@ -96,6 +100,7 @@
 - **Steps:**
  1. Click the "Contact Sales" button in the "Get Started" section.
  2. Verify that it redirects to the `contact.html` page.
+
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/get-started-contact-sales-btn.gif)
 
 # 7. Footer
@@ -118,6 +123,7 @@
  6. Verify that it scrolls to the "Reviews" section on the home page.
  7. Click on the "Help" link in the footer.
  8. Verify that it redirects to the `help.html` page.
+
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/footer-links.gif)
 
 **Test Case 7.3: Social Media Links**
@@ -125,4 +131,5 @@
 - **Steps:**
  1. Click on each social media icon (Facebook, Instagram, YouTube, Twitter) in the footer.
  2. Verify that each link opens the corresponding social media page in a new tab.
+
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/social-media-links.gif)
