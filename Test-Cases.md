@@ -138,7 +138,7 @@
 
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/social-media-links.gif)
 # 2. Help Page
-##  FAQ Dropdowns
+##   FAQ Dropdowns
 
 **Test Case**: Verify the functionality of each FAQ dropdown.
 
@@ -154,7 +154,7 @@
 
 # 3. Contact Sales Page
 
-## Form Fields
+##   Form Fields
 - **Test Case:** Check if the form fields are correctly displayed and functional.
 - **Test Method:**
   - Open the HTML file in a browser.
@@ -162,20 +162,20 @@
     - First name, Last name, Email address, Phone number, Company.
   - Ensure the required fields are marked with `*` and cannot be left empty.
 
-## Radio Buttons
+##   Radio Buttons
 - **Test Case:** Check the functionality of radio buttons for package selection.
 - **Test Method:**
   - Open the HTML file in a browser.
   - Verify the presence and functionality of radio buttons for "Premium," "Business," and "Cloud Startup."
   - Ensure only one radio button can be selected at a time.
 
-## Text Area
+##   Text Area
 - **Test Case:** Check if the text area for additional messages is functional.
 - **Test Method:**
   - Open the HTML file in a browser.
   - Verify the presence and functionality of the text area with placeholder text.
 
-## Submit Button and reCAPTCHA
+##   Submit Button and reCAPTCHA
 - **Test Case:** Check if the submit button and reCAPTCHA are functional.
 - **Test Method:**
   - Open the HTML file in a browser.
@@ -184,7 +184,7 @@
 
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/contact-page.gif)
 
-## Contact Information
+##   Contact Information
 - **Test Case:** Check if the contact information is correctly displayed.
 - **Test Method:**
   - Open the HTML file in a browser.
