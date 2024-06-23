@@ -68,6 +68,7 @@
 - **Steps:**
  1. Click the "Contact Sales" button in the pricing section.
  2. Verify that it redirects to the `contact.html` page.
+![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/pricing-cards-contact-sales-btn.gif)
 
 # 4. Four Cards Section
 
