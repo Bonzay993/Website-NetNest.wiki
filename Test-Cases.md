@@ -139,7 +139,7 @@
 ![Example GIF](https://github.com/Bonzay993/Website-NetNest/blob/main/testcases/gifs/social-media-links.gif)
 
 # 2. Help Page
-##   FAQ Dropdowns
+ ##   FAQ Dropdowns
 
 **Test Case**: Verify the functionality of each FAQ dropdown.
 
